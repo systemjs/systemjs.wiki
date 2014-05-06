@@ -22,7 +22,8 @@ To create a custom format extension, create a new instantiate extension that set
         // we set exports gradually for circular reference support
         exports.val = 'here';
 
-        // alternatively, if circular reference support is not important, just return an exports object
+        // alternatively, if circular reference support is not important,
+        // just return the exports object directly
         return { 'screw': 'circular references' };
       }
 
