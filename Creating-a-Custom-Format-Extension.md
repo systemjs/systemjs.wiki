@@ -8,7 +8,8 @@ To create a custom format extension, create a new instantiate extension that set
 
     // only detect the format if it has not already been detected as this format or as
     // another format already (ES6 and System.register detection always happen first)
-    if (load.metadata.format == 'myformat' || !load.metadata.format && load.source.match(myFormatRegEx)) {
+    if (load.metadata.format == 'myformat' || 
+        !load.metadata.format && load.source.match(myFormatRegEx)) {
 
       load.metadata.deps = ['./unnormalized', 'dependencies'];
 
