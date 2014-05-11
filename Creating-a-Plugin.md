@@ -6,8 +6,12 @@ The hooks plugins can override are `locate`, `fetch`, `translate` and `instantia
 
 Read more about loader extensions and hooks at the [ES6 Module Loader polyfill wiki](https://github.com/ModuleLoader/es6-module-loader/wiki/Extending-the-ES6-Loader).
 
-**The `translate` and `instantiate` hooks are called with a second argument that contains the loader's implementation of those hooks.
-For example, a plugin which wants automatic format detection should call these hooks in its translate and instantiate if they are provided.**
+The behavior of the hooks is:
+
+* Locate: Overrides the location of the plugin resource
+* Fetch: Called with third argument representing default fetch function, has full control of fetch output.
+* Translate: Returning undefined, assumes `load.source` was modified, and runs default translate hooks as well. Returning a source skips running the default hooks.
+* Instantiate: Returning undefined, assumes default instantiate hooks using metadata. Returning a value defines the module as that value.
 
 #### Sample CoffeeScript Plugin
 
@@ -18,7 +22,7 @@ js/coffee.js:
   var CoffeeScript = require('coffeescript');
 
   exports.translate = function(load) {
-    return CoffeeScript.compile(load.source);
+    load.source = CoffeeScript.compile(load.source);
   }
 ```
 
@@ -44,7 +48,7 @@ A CSS plugin, on the other hand, could override the fetch hook:
 
 js/css.js:
 ```javascript
-  exports.fetch = function(load) {
+  exports.fetch = function(load, fetch) {
     return new Promise(function(resolve, reject) {
       var cssFile = load.address;
 
