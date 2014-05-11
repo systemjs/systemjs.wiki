@@ -64,4 +64,4 @@ js/css.js:
 
 Each loader hook can either return directly or return a promise for the value.
 
-The other loader hooks are also treated identically to the specification.
+The other loader hooks are also treated otherwise identically to the specification.
