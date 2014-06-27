@@ -11,7 +11,7 @@ The behavior of the hooks is:
 * Locate: Overrides the location of the plugin resource
 * Fetch: Called with third argument representing default fetch function, has full control of fetch output.
 * Translate: Returning undefined, assumes `load.source` was modified, and runs default translate hooks as well. Returning a source skips running the default hooks.
-* Execute: Providing this hook as a promise or function allows the plugin to define a custom module object.
+* Instantiate: Providing this hook as a promise or function allows the plugin to hook instantiate. Any return value becomes the defined custom module object for the plugin call.
 
 #### Sample CoffeeScript Plugin
 
