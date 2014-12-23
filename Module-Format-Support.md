@@ -1,5 +1,18 @@
 ### Format Detection
 
+When loading from CommonJS, AMD or globals, SystemJS will detect the format automatically.
+
+Any module type can be loaded from any other type thanks to [zebra-striping](https://github.com/ModuleLoader/es6-module-loader/wiki/Circular-References-&-Bindings#zebra-striping).
+
+When loading CommonJS, AMD or globals from ES6, use the `default` import syntax:
+
+app/es6-loading-commonjs:
+```javascript
+import _ from './underscore';
+```
+
+Where underscore.js is located in the same folder.
+
 To skip format detection and enforce interpretation of a module as a specific format, use [meta configuration].
 
 This means either including `"format es6";` at the top of the script, or writing `System.meta['normalized/module/name'] = { format: 'es6' }`.
