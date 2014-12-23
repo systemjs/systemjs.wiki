@@ -1,4 +1,4 @@
-### Compiling all Modules into a Bundle
+### Compiling Modules into a Bundle
 
 [SystemJS builder](https://github.com/systemjs/builder) provides comprehensive support for compiling all module formats into a single bundle in a way that supports [circular references and zebra-striping](https://github.com/ModuleLoader/es6-module-loader/wiki/Circular-References-&-Bindings).
 
