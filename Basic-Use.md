@@ -38,6 +38,8 @@ Module format detection happens in the order System.register, ES6, AMD, then Com
 
 Named defines are also supported, with the return value for a module containing named defines being its last named define.
 
+#### File access from files
+
 > _Note that when running locally, ensure you are running from a local server or a browser with local XHR requests enabled. If not you will get an error message._
 
 > _For Chrome on Mac, you can run it with: `/Applications/Google\ Chrome.app/Contents/MacOS/Google\ Chrome --allow-file-access-from-files &> /dev/null &`_
