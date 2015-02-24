@@ -13,7 +13,7 @@ import _ from './underscore';
 
 Where underscore.js is located in the same folder.
 
-To skip format detection and enforce interpretation of a module as a specific format, use [meta configuration].
+To skip format detection and enforce interpretation of a module as a specific format, use [meta configuration](https://github.com/systemjs/systemjs/wiki/Meta-Configuration).
 
 This means either including `"format es6";` at the top of the script, or writing `System.meta['normalized/module/name'] = { format: 'es6' }`.
 
