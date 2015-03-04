@@ -12,7 +12,7 @@ Now an import of the form:
   System.import('jquery');
 ```
 
-will load a load will be made to the file `/lib/jquery@2.0.3.js`.
+will load `/lib/jquery@2.0.3.js`.
 
 This centralises the version management to the configuration file, which is key to handling versions with correct caching.
 
