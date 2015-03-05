@@ -20,7 +20,7 @@ Default: `./`
 
 All module paths are resolved relative to `baseURL`. It defaults to the current page path.
 
-#### bundle *(extension)*
+#### bundle
 Type: `Object`
 
 Bundles allow a collection of modules to be downloaded together as a package whenever any module from that collection is requested. Useful for splitting an application into sub-modules for production. Use with the [SystemJS Builder](https://github.com/systemjs/builder).
@@ -33,7 +33,7 @@ System.bundles = {
 
 A built bundle file must contain the exact named defines or named System.register statements for the modules it contains. Mismatched names will result in separate requests still being made.
 
-#### depCache *(extension)*
+#### depCache
 Type: `Object`
 
 An alternative to bundling. When a module specified in depCache is loaded, asynchronous loading of its listed dependencies begins. Useful for module dependencies that are ubiquitous and hosted on CDN's that you do not wish to bundle with your app.
@@ -49,7 +49,7 @@ System.import('moduleA')
 
 Over HTTP/2 this approach may be preferable as it allows files to be individually cached in the browser meaning bundle optimizations are no longer a concern.
 
-#### map *(extension)*
+#### map
 Type: `Object`
 
 The map option allows you to map a module alias to its location. For example:
@@ -151,7 +151,7 @@ System.config({
 
 A list of options is available in the [Traceur project documentation](https://github.com/google/traceur-compiler/wiki/Options-for-Compiling).
 
-#### versions *(extension)*
+#### versions
 Type: `Object`
 
 Allows specification of versions at config time. Supports multiple versions and [semver-compliant](http://semver.org/) version matching.
