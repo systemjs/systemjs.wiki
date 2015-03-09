@@ -8,7 +8,7 @@ For the community plugins, see https://github.com/systemjs/systemjs#plugins.
 #### Template Projects
 
 * [AngularJS Seed Project](https://github.com/amcdnl/systemjs-test) by [amcdnl](https://twitter.com/amcdnl)
-* [Extended AngularJS Seed Project](https://github.com/lookfirst/systemjs-seed) by [Jon Stevens](https://github.com/lookfirst)
+* [SystemJS + Angular + React + ES6 Seed](https://github.com/lookfirst/systemjs-seed) by [Jon Stevens](https://github.com/lookfirst)
 
 #### Tools
 * [Karma Plugin](https://www.npmjs.com/package/karma-systemjs)
