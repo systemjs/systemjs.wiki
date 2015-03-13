@@ -48,7 +48,7 @@ window.require = window.requirejs = System.amdRequire;
 
 ### Globals (global)
 
-When a module is loaded as a global, the global object is detected automatically from the change in the `window` properties:
+When a module is loaded as a global, it is allowed to write the the environment global, and then the global object is detected automatically from the change in the environment global properties:
 
 app/sample-global.js
 ```javascript
@@ -61,7 +61,9 @@ app/sample-global.js
   });
 ```
 
-The global is re-written back to the window before executing any dependencies, allowing for multi-version global module support.
+The global is then re-written back to the window before executing any dependencies, allowing for multi-version global module support.
+
+The global is still left defined, as there are some closures that require asynchronous access to the global name that can't be scoped. An explicit global shimming to avoid this is in progress - https://github.com/systemjs/systemjs/issues/148.
 
 When multiple global properties are detected, the module object becomes the collection of those objects:
 
