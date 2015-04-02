@@ -20,6 +20,8 @@ Default: `./`
 
 All module paths are resolved relative to `baseURL`. It defaults to the current page path.
 
+_Ensure the `baseURL` is a path that contains all modules. Backtracking below the `baseURL` is not guaranteed to be supported in SystemJS and SystemJS Builder._
+
 #### bundle
 Type: `Object`
 
