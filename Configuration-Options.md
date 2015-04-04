@@ -11,8 +11,18 @@ System.optionB = {};
 
 #### babelOptions
 Type: `Object`
+Default: `{}`
 
-Options for the Babel transpiler.
+Set the Babel transpiler options.
+
+```javascript
+System.config({
+    babelOptions: {
+    }
+});
+```
+
+A list of options is available in the [Babel project documentation](https://babeljs.io/docs/usage/options/).
 
 #### baseURL
 Type: `String` 
