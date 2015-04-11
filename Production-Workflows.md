@@ -2,7 +2,7 @@
 
 [SystemJS builder](https://github.com/systemjs/builder) provides comprehensive support for compiling all module formats into a single bundle in a way that supports [circular references and zebra-striping](https://github.com/ModuleLoader/es6-module-loader/wiki/Circular-References-&-Bindings).
 
-It also offers the ability to [create self-executing bundles](https://github.com/systemjs/builder#sfx-bundles) that can run without needing SystemJS present at all by embedding a micro-loader implementation.
+It also offers the ability to [create self-executing bundles](https://github.com/systemjs/builder#self-executing-sfx-bundles) that can run without needing SystemJS present at all by embedding a micro-loader implementation.
 
 ### DepCache
 
