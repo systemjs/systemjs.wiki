@@ -7,6 +7,8 @@ Map configuration alters the module name at the normalization stage. It is usefu
   System.import('jquery/submodule') // -> `location/for/jquery/submodule'
 ```
 
+The location used as the target of the map is any valid module name itself.
+
 Contexual map configuration can also be used to provide maps only for certain modules, which is useful for version mappings:
 
 ```javascript  
