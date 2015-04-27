@@ -13,3 +13,4 @@ For the community plugins, see https://github.com/systemjs/systemjs#plugins.
 #### Tools
 * [Karma Plugin](https://www.npmjs.com/package/karma-systemjs)
 * [AssetGraph Transform](https://github.com/gocardless/systemjs-assetgraph)
+* [SystemJS Route Bundler](https://github.com/Swimlane/systemjs-route-bundler)
