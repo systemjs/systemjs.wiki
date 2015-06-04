@@ -1,3 +1,5 @@
+_This Wiki page is out of date and covers the SystemJS 0.16 branch only. For the latest documentation see https://github.com/systemjs/systemjs/tree/master/docs._
+
 The [register extension](https://github.com/systemjs/systemjs/blob/master/lib/extension-register.js) handles all module format processing through the metadata object.
 
 To create a custom format extension, create a new instantiate extension that sets metadata for the register extension:
