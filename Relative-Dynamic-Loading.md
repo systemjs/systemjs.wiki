@@ -1,3 +1,5 @@
+_This Wiki page is out of date and covers the SystemJS 0.16 branch only. For the latest documentation see https://github.com/systemjs/systemjs/tree/master/docs._
+
 ES6 modules can check their own name from the global variable `__moduleName`. `__moduleAddress` is also available.
 
 In CommonJS and AMD, this is available at `module.id`.
