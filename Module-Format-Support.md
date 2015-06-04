@@ -1,3 +1,5 @@
+_This Wiki page is out of date and covers the SystemJS 0.16 branch only. For the latest documentation see https://github.com/systemjs/systemjs/tree/master/docs._
+
 ### Format Detection
 
 When loading from CommonJS, AMD or globals, SystemJS will detect the format automatically.
