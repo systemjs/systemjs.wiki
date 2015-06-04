@@ -1,3 +1,5 @@
+_This Wiki page is out of date and covers the SystemJS 0.16 branch only. For the latest documentation see https://github.com/systemjs/systemjs/tree/master/docs._
+
 ### Compiling Modules into a Bundle
 
 [SystemJS builder](https://github.com/systemjs/builder) provides comprehensive support for compiling all module formats into a single bundle in a way that supports [circular references and zebra-striping](https://github.com/ModuleLoader/es6-module-loader/wiki/Circular-References-&-Bindings).
