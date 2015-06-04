@@ -1,3 +1,5 @@
+_This Wiki page is out of date and covers the SystemJS 0.16 branch only. For the latest documentation see https://github.com/systemjs/systemjs/tree/master/docs._
+
 An optional syntax for version support can be used: `moduleName@version`.
 
 For example, consider an app which wants to specify the jQuery version through config:
