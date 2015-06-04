@@ -1,3 +1,5 @@
+_This Wiki page is out of date and covers the SystemJS 0.16 branch only. For the latest documentation see https://github.com/systemjs/systemjs/tree/master/docs._
+
 ### Configuration Options
 
 Once loaded, we can set any of the loader's configuration options (listed below) in one of the following ways:
