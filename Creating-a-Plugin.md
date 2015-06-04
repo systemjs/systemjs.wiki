@@ -1,3 +1,5 @@
+_This Wiki page is out of date and covers the SystemJS 0.16 branch only. For the latest documentation see https://github.com/systemjs/systemjs/tree/master/docs._
+
 ### Creating a Plugin
 
 A plugin is just a set of overrides for the loader hooks of the ES6 module specification.
