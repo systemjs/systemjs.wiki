@@ -1,3 +1,5 @@
+_This Wiki page is out of date and covers the SystemJS 0.16 branch only. For the latest documentation see https://github.com/systemjs/systemjs/tree/master/docs._
+
 Map configuration alters the module name at the normalization stage. It is useful for creating aliases:
 
 ```javascript
