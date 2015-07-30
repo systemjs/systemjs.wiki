@@ -144,7 +144,7 @@ Any reference to `jquery` in other modules will also use this same resource.
 It is also possible to define wildcard paths rules. The most specific rule will be used:
 
 ```javascript
-  System.paths['lodash/*'] = '/js/lodash/*.js'
+  System.paths['lodash/*'] = '/js/lodash/*.js';
   System.import('lodash/map').then(function(map) {
     // ...
   });
