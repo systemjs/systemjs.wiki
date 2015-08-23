@@ -13,6 +13,7 @@ For the community plugins, see https://github.com/systemjs/systemjs#plugins.
 * [SystemJS + Angular + React + ES6 Seed](https://github.com/lookfirst/systemjs-seed) by [Jon Stevens](https://github.com/lookfirst)
 
 #### Tools
+* [NodeJS SourceMaps Support](https://github.com/dmail/system-node-sourcemap)
 * [Karma Plugin](https://www.npmjs.com/package/karma-systemjs)
 * [AssetGraph Transform](https://github.com/gocardless/systemjs-assetgraph)
 * [SystemJS Route Bundler](https://github.com/Swimlane/systemjs-route-bundler)
