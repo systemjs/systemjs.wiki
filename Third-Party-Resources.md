@@ -12,6 +12,8 @@ For the community plugins, see https://github.com/systemjs/systemjs#plugins.
 * [Angular2 Example Starter Project](https://github.com/johnpapa/angular2-go) by [John Papa](https://twitter.com/John_Papa)
 * [AngularJS Seed Project](https://github.com/amcdnl/systemjs-test) by [amcdnl](https://twitter.com/amcdnl)
 * [SystemJS + Angular + React + ES6 Seed](https://github.com/lookfirst/systemjs-seed) by [Jon Stevens](https://github.com/lookfirst)
+* [Angular 2 Starter using SystemJS Builder](https://github.com/antonybudianto/angular2-starter)
+
 
 #### Tools
 * [NodeJS SourceMaps Support](https://github.com/dmail/system-node-sourcemap)
